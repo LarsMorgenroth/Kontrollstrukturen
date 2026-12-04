@@ -1,12 +1,12 @@
-print("Erster Widerstand")
+total_resistance = input("calculate in series or in parallel (series/parallel):  ")
+
 first_resistor=float(input("first resistor: "))
-print("Zweiter Widerstand")
 second_resistor=float(input("second resistor: "))
 
-if first_resistor ==second_resistor:
-   Gesamtwiderstand=first_resistor*second_resistor / first_resistor + second_resistor
+if total_resistance=="series":
+    print("total resistance",first_resistor+second_resistor)
 else:
-    Gesamtwiderstand=first_resistor+second_resistor
-print("Gesamtwiderstand:", Gesamtwiderstand)
+    total_resistance=(first_resistor*second_resistor)/(first_resistor+second_resistor)
+    print("total resistance",total_resistance)
 
 
